@@ -1,2 +1,7 @@
 # hello-world
-Practice for Github workflow
+
+Practice for GitHub workflow.
+
+## About me
+
+I am currently studying cybersecurity.
